@@ -1,0 +1,11 @@
+node_modules/
+dist/
+backend/public/
+.DS_Store
+*.zip
+
+# Passwords and keys. Only the empty example is shared.
+.env
+.env.*
+*.env
+!.env.example
